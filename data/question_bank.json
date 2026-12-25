@@ -1,0 +1,379 @@
+{
+  "questions": [
+    {
+      "id": "Q01",
+      "topic": "Aljabar",
+      "difficulty_b": -1.8,
+      "difficulty": "mudah",
+      "a": 1.0,
+      "text": "[Aljabar] Jika x = 2 dan y = 3, berapakah nilai dari 3x + 2y?",
+      "options": [
+        12,
+        13,
+        10,
+        15
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q02",
+      "topic": "Aljabar",
+      "difficulty_b": -0.9,
+      "difficulty": "mudah",
+      "a": 1.0,
+      "text": "[Aljabar] Jika x = 3 dan y = 4, berapakah nilai dari 4x + 3y?",
+      "options": [
+        24,
+        22,
+        27,
+        25
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q03",
+      "topic": "Aljabar",
+      "difficulty_b": 0.1,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Aljabar] Jika x = 4 dan y = 5, berapakah nilai dari 5x + 4y?",
+      "options": [
+        41,
+        40,
+        43,
+        38
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "topic": "Aljabar",
+      "difficulty_b": 1.0,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Aljabar] Jika x = 5 dan y = 6, berapakah nilai dari 6x + 5y?",
+      "options": [
+        63,
+        60,
+        58,
+        61
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q05",
+      "topic": "Aljabar",
+      "difficulty_b": 1.9,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Aljabar] Jika x = 1 dan y = 7, berapakah nilai dari 7x + 1y?",
+      "options": [
+        17,
+        15,
+        14,
+        12
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q06",
+      "topic": "Geometri",
+      "difficulty_b": -1.5,
+      "difficulty": "mudah",
+      "a": 1.0,
+      "text": "[Geometri] Jika x = 2 dan y = 8, berapakah nilai dari 8x + 2y?",
+      "options": [
+        33,
+        32,
+        35,
+        30
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q07",
+      "topic": "Geometri",
+      "difficulty_b": -0.5,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Geometri] Jika x = 3 dan y = 2, berapakah nilai dari 2x + 3y?",
+      "options": [
+        12,
+        10,
+        15,
+        13
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q08",
+      "topic": "Geometri",
+      "difficulty_b": 0.4,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Geometri] Jika x = 4 dan y = 3, berapakah nilai dari 3x + 4y?",
+      "options": [
+        25,
+        22,
+        24,
+        27
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q09",
+      "topic": "Geometri",
+      "difficulty_b": 1.3,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Geometri] Jika x = 5 dan y = 4, berapakah nilai dari 4x + 5y?",
+      "options": [
+        41,
+        38,
+        43,
+        40
+      ],
+      "answer": 3
+    },
+    {
+      "id": "Q10",
+      "topic": "Geometri",
+      "difficulty_b": 2.1,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Geometri] Jika x = 1 dan y = 5, berapakah nilai dari 5x + 1y?",
+      "options": [
+        10,
+        11,
+        8,
+        13
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q11",
+      "topic": "Bilangan",
+      "difficulty_b": -1.2,
+      "difficulty": "mudah",
+      "a": 1.0,
+      "text": "[Bilangan] Jika x = 2 dan y = 6, berapakah nilai dari 6x + 2y?",
+      "options": [
+        22,
+        27,
+        25,
+        24
+      ],
+      "answer": 3
+    },
+    {
+      "id": "Q12",
+      "topic": "Bilangan",
+      "difficulty_b": -0.3,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Bilangan] Jika x = 3 dan y = 7, berapakah nilai dari 7x + 3y?",
+      "options": [
+        40,
+        42,
+        45,
+        43
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q13",
+      "topic": "Bilangan",
+      "difficulty_b": 0.6,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Bilangan] Jika x = 4 dan y = 8, berapakah nilai dari 8x + 4y?",
+      "options": [
+        62,
+        64,
+        65,
+        67
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q14",
+      "topic": "Bilangan",
+      "difficulty_b": 1.5,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Bilangan] Jika x = 5 dan y = 2, berapakah nilai dari 2x + 5y?",
+      "options": [
+        20,
+        21,
+        23,
+        18
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q15",
+      "topic": "Bilangan",
+      "difficulty_b": 2.0,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Bilangan] Jika x = 1 dan y = 3, berapakah nilai dari 3x + 1y?",
+      "options": [
+        6,
+        7,
+        9,
+        4
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q16",
+      "topic": "Statistika",
+      "difficulty_b": -0.8,
+      "difficulty": "mudah",
+      "a": 1.0,
+      "text": "[Statistika] Jika x = 2 dan y = 4, berapakah nilai dari 4x + 2y?",
+      "options": [
+        14,
+        16,
+        17,
+        19
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q17",
+      "topic": "Statistika",
+      "difficulty_b": 0.0,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Statistika] Jika x = 3 dan y = 5, berapakah nilai dari 5x + 3y?",
+      "options": [
+        30,
+        31,
+        28,
+        33
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q18",
+      "topic": "Statistika",
+      "difficulty_b": 0.8,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Statistika] Jika x = 4 dan y = 6, berapakah nilai dari 6x + 4y?",
+      "options": [
+        51,
+        48,
+        46,
+        49
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q19",
+      "topic": "Statistika",
+      "difficulty_b": 1.6,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Statistika] Jika x = 5 dan y = 7, berapakah nilai dari 7x + 5y?",
+      "options": [
+        68,
+        73,
+        70,
+        71
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q20",
+      "topic": "Statistika",
+      "difficulty_b": 2.2,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Statistika] Jika x = 1 dan y = 8, berapakah nilai dari 8x + 1y?",
+      "options": [
+        16,
+        19,
+        14,
+        17
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q21",
+      "topic": "Peluang",
+      "difficulty_b": -1.0,
+      "difficulty": "mudah",
+      "a": 1.0,
+      "text": "[Peluang] Jika x = 2 dan y = 2, berapakah nilai dari 2x + 2y?",
+      "options": [
+        6,
+        8,
+        9,
+        11
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q22",
+      "topic": "Peluang",
+      "difficulty_b": -0.2,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Peluang] Jika x = 3 dan y = 3, berapakah nilai dari 3x + 3y?",
+      "options": [
+        18,
+        16,
+        21,
+        19
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q23",
+      "topic": "Peluang",
+      "difficulty_b": 0.5,
+      "difficulty": "sedang",
+      "a": 1.0,
+      "text": "[Peluang] Jika x = 4 dan y = 4, berapakah nilai dari 4x + 4y?",
+      "options": [
+        35,
+        30,
+        32,
+        33
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q24",
+      "topic": "Peluang",
+      "difficulty_b": 1.2,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Peluang] Jika x = 5 dan y = 5, berapakah nilai dari 5x + 5y?",
+      "options": [
+        50,
+        53,
+        48,
+        51
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q25",
+      "topic": "Peluang",
+      "difficulty_b": 1.8,
+      "difficulty": "sulit",
+      "a": 1.0,
+      "text": "[Peluang] Jika x = 1 dan y = 6, berapakah nilai dari 6x + 1y?",
+      "options": [
+        10,
+        15,
+        12,
+        13
+      ],
+      "answer": 2
+    }
+  ]
+}
